@@ -1,0 +1,12 @@
+node_modules/
+dist/
+data/
+.env
+client/.env
+__pycache__/
+*.pyc
+wxauto_logs/
+wechat_screenshot.png
+test_wx_key.py
+test_wx_ui.py
+test_api.ts

@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-size: 26px;
+  }
+  body {
+    @apply bg-gradient-to-br from-slate-50 via-purple-50 to-pink-50 min-h-screen;
+    font-family: 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+  }
+}
+
+@layer components {
+  .glass-card {
+    @apply bg-white/70 backdrop-blur-xl border border-white/40 shadow-lg shadow-purple-500/5;
+  }
+  .glow-btn {
+    @apply bg-gradient-to-r from-violet-500 to-fuchsia-500 text-white font-semibold
+           shadow-lg shadow-violet-500/30 hover:shadow-violet-500/50
+           hover:from-violet-600 hover:to-fuchsia-600
+           active:scale-[0.98] transition-all duration-200;
+  }
+  .glow-btn:disabled {
+    @apply from-gray-300 to-gray-400 shadow-none cursor-not-allowed;
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "name": "chat-sentiment-analyzer",
+  "version": "1.0.0",
+  "description": "聊天情感分析工具 - 通过五个维度分析聊天记录中的好感度",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "build:client": "npm run build --prefix client",
+    "dev": "concurrently \"npm run dev:server\" \"npm run dev:client\"",
+    "dev:server": "tsx watch server/index.ts",
+    "dev:client": "npm run dev --prefix client",
+    "start:server": "node --import tsx server/index.ts",
+    "test": "vitest --run",
+    "test:watch": "vitest"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.12",
+    "@types/cors": "^2.8.17",
+    "@types/express": "^5.0.0",
+    "@types/sql.js": "^1.4.9",
+    "@types/supertest": "^6.0.2",
+    "@types/ws": "^8.18.1",
+    "concurrently": "^9.2.1",
+    "fast-check": "^4.1.1",
+    "supertest": "^7.1.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0",
+    "vitest": "^3.2.1"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.7.0",
+    "clipboardy": "^5.3.0",
+    "cors": "^2.8.5",
+    "dayjs": "^1.11.13",
+    "dotenv": "^17.3.1",
+    "express": "^4.21.0",
+    "openai": "^6.22.0",
+    "sql.js": "^1.14.0",
+    "ws": "^8.19.0"
+  }
+}
